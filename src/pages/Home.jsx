@@ -86,7 +86,7 @@ export default function Home() {
                   <AnimatedCounter label="Happy Clients" value={650} suffix="+" />
                 </StaggerItem>
                 <StaggerItem>
-                  <AnimatedCounter label="Hyderabad Locations" value={25} suffix="+" />
+                  <AnimatedCounter label="Ahmedabad Locations" value={25} suffix="+" />
                 </StaggerItem>
               </Stagger>
             </div>
@@ -137,7 +137,7 @@ export default function Home() {
         <Reveal>
           <div className="text-xs font-semibold text-slate-600 dark:text-white/70">Testimonials</div>
           <h2 className="mt-2 text-2xl md:text-3xl font-semibold tracking-tight text-slate-900 dark:text-white">
-            Loved by Hyderabad clients
+            Loved by Ahmedabad clients
           </h2>
         </Reveal>
         <Stagger className="mt-6 grid gap-4 md:grid-cols-3">

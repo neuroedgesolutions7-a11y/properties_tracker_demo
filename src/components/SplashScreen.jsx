@@ -19,7 +19,7 @@ export default function SplashScreen({ onDone }) {
           transition={{ duration: 0.65, ease: [0.2, 0.8, 0.2, 1] }}
           className="h-24 w-24 overflow-hidden rounded-[28px] bg-white ring-1 ring-slate-900/10 shadow-soft dark:bg-white/5 dark:ring-white/10"
         >
-          <img src={logo} alt="Property Guide Hyderabad" className="h-full w-full object-contain" />
+          <img src={logo} alt="Property Guide Ahmedabad" className="h-full w-full object-contain" />
         </motion.div>
 
         <motion.div
@@ -29,7 +29,7 @@ export default function SplashScreen({ onDone }) {
           className="text-center"
         >
           <div className="text-xl font-semibold tracking-tight text-slate-900 dark:text-white">
-            Property Guide Hyderabad
+            Property Guide Ahmedabad
           </div>
           <div className="mt-1 text-sm text-slate-600 dark:text-white/70">Loading premium experience…</div>
         </motion.div>

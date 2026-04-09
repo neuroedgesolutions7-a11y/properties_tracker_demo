@@ -4,7 +4,7 @@ const testimonials = [
     role: 'Home Buyer',
     avatar: 'https://randomuser.me/api/portraits/women/44.jpg',
     quote:
-      'Property Guide Hyderabad helped us shortlist premium homes quickly. The process felt transparent and professional.',
+      'Property Guide Ahmedabad helped us shortlist premium homes quickly. The process felt transparent and professional.',
   },
   {
     name: 'Rohit Sharma',
