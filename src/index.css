@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans bg-slate-50 text-slate-900 antialiased;
+    background-image: radial-gradient(1100px 520px at 10% -10%, rgba(245, 158, 11, 0.14), transparent 60%),
+      radial-gradient(900px 520px at 95% 0%, rgba(16, 185, 129, 0.10), transparent 60%),
+      linear-gradient(180deg, #ffffff 0%, #f7f7fb 60%, #f1f5f9 100%);
+  }
+
+  .dark body {
+    @apply bg-brand-primary text-slate-100;
+    background-image: radial-gradient(980px 520px at 20% -10%, rgba(245, 158, 11, 0.18), transparent 60%),
+      radial-gradient(900px 520px at 90% 10%, rgba(16, 185, 129, 0.16), transparent 55%),
+      linear-gradient(180deg, #0b1220 0%, #111827 55%, #070a12 100%);
+  }
+
+  ::selection {
+    background: rgba(245, 158, 11, 0.35);
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply border backdrop-blur-md shadow-glass bg-white/85 border-slate-300/60;
+    @apply dark:bg-white/5 dark:border-white/10;
+  }
+
+  .glass-soft {
+    @apply border backdrop-blur-sm shadow-soft bg-white/85 border-slate-300/60;
+    @apply dark:bg-white/5 dark:border-white/10;
+  }
+}
